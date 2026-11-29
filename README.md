@@ -224,7 +224,7 @@ Elle distingue :
 
 ## Technologies utilisées
 
-| Technologie | Utilisation | Version |
+| Technologie | Utilisation |
 |---|---|---|
 | Python | Langage de programmation |
 | Pandas | Manipulation et analyse des données |
