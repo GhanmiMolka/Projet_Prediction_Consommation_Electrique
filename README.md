@@ -335,7 +335,6 @@ Projet académique réalisé dans le cadre de Mini projet 7 : Programmation avan
 
 - **Membre :** Ghanmi Molka
 
-
 ---
 
 ## Perspectives d'amélioration
