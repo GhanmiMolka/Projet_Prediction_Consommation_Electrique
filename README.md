@@ -30,7 +30,7 @@ Une application web développée avec **Streamlit** permet aux utilisateurs de r
 
 ---
 
-## 📂 Structure du projet
+## Structure du projet
 
 ```text
 Projet_Consommation_Electrique/
@@ -57,7 +57,7 @@ Projet_Consommation_Electrique/
 └── venv/
 ```
 
-### 📁 Description des fichiers
+### Description des fichiers
 
 | Fichier / dossier | Description |
 |---|---|
@@ -74,7 +74,7 @@ Projet_Consommation_Electrique/
 
 ---
 
-## 📊 Dataset
+## Dataset
 
 Les données proviennent d'une enquête réalisée auprès de foyers tunisiens.
 
@@ -122,7 +122,7 @@ Les résultats de ces analyses sont disponibles dans le dossier `resultats/`.
 
 ---
 
-## 🤖 Machine Learning
+## Machine Learning
 
 ### Préparation des données
 
@@ -192,7 +192,7 @@ Les résultats détaillés sont disponibles dans le dossier `resultats/`.
 
 ---
 
-## 💻 Application web
+## Application web
 
 L'application a été développée avec Streamlit afin de proposer une interface simple et accessible aux citoyens.
 
@@ -209,7 +209,7 @@ L'application a été développée avec Streamlit afin de proposer une interface
 - Estimation des factures.
 - Affichage de conseils pour économiser l'électricité.
 
-### 💰 Estimation de la facture
+### Estimation de la facture
 
 L'application estime la facture à partir de la consommation prédite, du tarif indicatif du kWh et de la puissance électrique du compteur.
 
@@ -223,7 +223,7 @@ Les estimations sont indicatives et peuvent différer des factures réelles en f
 
 ---
 
-## 🛠️ Technologies utilisées
+## Technologies utilisées
 
 | Technologie | Utilisation | Version |
 |---|---|---|
@@ -240,7 +240,7 @@ Les versions exactes des bibliothèques sont enregistrées dans le fichier `requ
 
 ---
 
-## ⚙️ Installation
+## Installation
 
 ### 1. Cloner le dépôt GitHub
 
@@ -276,7 +276,7 @@ pip install -r requirements.txt
 
 ---
 
-## ▶️ Exécution
+## ▶Exécution
 
 ### Vérification de la structure des données
 
@@ -308,7 +308,7 @@ L'application s'ouvre dans le navigateur et permet d'effectuer des prédictions 
 
 ---
 
-## 📦 Génération des dépendances
+## Génération des dépendances
 
 Pour générer ou mettre à jour le fichier `requirements.txt` à partir de l'environnement Python actif :
 
@@ -330,7 +330,7 @@ pip show pandas numpy matplotlib seaborn scikit-learn joblib streamlit
 
 ---
 
-## 👥 Équipe du projet
+## Équipe du projet
 
 Projet académique réalisé dans le cadre de Mini projet 7 : Programmation avancée avec Python 
 
@@ -345,7 +345,6 @@ Projet académique réalisé dans le cadre de Mini projet 7 : Programmation avan
 - Tester de nouveaux algorithmes de prédiction.
 - Améliorer la précision des estimations.
 - Ajouter de nouvelles fonctionnalités à l'application.
-- Intégrer des données réelles de consommation sur plusieurs périodes.
 - Déployer l'application en ligne pour permettre son utilisation à distance.
 
 ---
