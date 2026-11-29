@@ -30,18 +30,18 @@ Une application web développée avec **Streamlit** permet aux utilisateurs de r
 
 ---
 
-## Structure du projet
+## 📂 Structure du projet
 
+```text
 Projet_Consommation_Electrique/
 │
-├── data
+├── data/
 │   ├── reponses_enquete.xlsx
 │   └── dataset_electricite.csv
 │
 ├── models/
 │   ├── modele_hiver.pkl
 │   └── modele_ete.pkl
-│
 │
 ├── resultats/
 │   └── Graphiques et résultats
@@ -55,6 +55,7 @@ Projet_Consommation_Electrique/
 ├── README.md
 ├── requirements.txt
 └── venv/
+```
 
 ### 📁 Description des fichiers
 
@@ -244,7 +245,7 @@ Les versions exactes des bibliothèques sont enregistrées dans le fichier `requ
 ### 1. Cloner le dépôt GitHub
 
 ```bash
-git clone https://github.com/GhanmiMolka/Projet_Consommation_Electrique.git
+git clone https://github.com/GhanmiMolka/Projet_Prediction_Consommation_Electrique.git
 ```
 
 ### 2. Accéder au dossier du projet
