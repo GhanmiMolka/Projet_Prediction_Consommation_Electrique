@@ -105,7 +105,7 @@ Les données sont préparées avant leur utilisation dans les modèles afin d'as
 
 ---
 
-## 🔎 Analyse exploratoire des données (EDA)
+## Analyse exploratoire des données (EDA)
 
 L'analyse exploratoire permet de mieux comprendre les données et les comportements des foyers.
 
@@ -177,7 +177,7 @@ Les modèles sélectionnés sont sauvegardés dans le dossier `models/` au forma
 
 ---
 
-## 📈 Évaluation des modèles
+## Évaluation des modèles
 
 Les modèles sont évalués à l'aide de métriques de régression permettant de mesurer la précision des prédictions.
 
