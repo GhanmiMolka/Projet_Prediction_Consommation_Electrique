@@ -49,6 +49,7 @@ Projet_Consommation_Electrique/
 ├── src/
 │   ├── nettoyage.py
 │   ├── structure_donnees.py
+│   ├── analyse.py
 │   └── prediction.py
 │
 ├── app.py
