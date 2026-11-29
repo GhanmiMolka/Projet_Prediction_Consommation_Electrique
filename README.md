@@ -226,14 +226,14 @@ Elle distingue :
 
 | Technologie | Utilisation | Version |
 |---|---|---|
-| Python | Langage de programmation | 
-| Pandas | Manipulation et analyse des données | 
-| NumPy | Calcul numérique | Voir 
-| Matplotlib | Visualisation des données | 
-| Seaborn | Visualisation statistique | 
-| Scikit-learn | Modélisation Machine Learning | 
-| Joblib | Sauvegarde et chargement des modèles | 
-| Streamlit | Développement de l'application web | 
+| Python | Langage de programmation |
+| Pandas | Manipulation et analyse des données |
+| NumPy | Calcul numérique |
+| Matplotlib | Visualisation des données |
+| Seaborn | Visualisation statistique |
+| Scikit-learn | Modélisation Machine Learning |
+| Joblib | Sauvegarde et chargement des modèles |
+| Streamlit | Développement de l'application web |
 
 Les versions exactes des bibliothèques sont enregistrées dans le fichier `requirements.txt`.
 
