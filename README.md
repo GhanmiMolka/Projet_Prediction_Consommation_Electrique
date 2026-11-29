@@ -224,7 +224,7 @@ Elle distingue :
 
 ## Technologies utilisées
 
-| Technologie | Utilisation |
+| Technologie | Utilisation | Version |
 |---|---|---|
 | Python | Langage de programmation | Voir `requirements.txt` |
 | Pandas | Manipulation et analyse des données | Voir `requirements.txt` |
