@@ -237,7 +237,7 @@ Elle distingue :
 
 Les versions exactes des bibliothèques sont enregistrées dans le fichier `requirements.txt`.
 
---
+---
 
 ## Installation
 
