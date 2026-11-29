@@ -275,7 +275,7 @@ pip install -r requirements.txt
 
 ---
 
-## ▶Exécution
+## Exécution
 
 ### Vérification de la structure des données
 
