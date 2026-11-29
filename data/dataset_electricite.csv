@@ -1,0 +1,148 @@
+date_reponse,region,type_logement,superficie,nombre_personnes,type_compteur,chauffage_electrique,climatiseur,chauffe_eau,machine_laver,lave_vaisselle,four_electrique,frequence_climatiseur,frequence_machine_laver,heures_chauffage_hiver,habitudes_economie,facture_hiver,facture_ete,factures_habituelles,niveau_confiance,puissance_compteur,consommation_hiver_kwh,consommation_ete_kwh
+2026-10-02 11:06:24,Ben Arous,Maison traditionnelle,200,6,Ancien,Non,Oui,Oui,Oui,Oui,Oui,Quelques heures par jour,3 fois ou plus,Jamais,Parfois,35,45,Oui,Assez confiant,10,28.1,42.1
+2026-10-02 17:05:13,Ariana,Appartement,100,2,Nouveau,Non,Oui,Oui,Oui,Non,Non,Plusieurs heures par jour,2 fois,Jamais,Parfois,25,35,Oui,Très confiant,6,18.26,29.26
+2026-10-03 08:19:00,Tunis,Maison traditionnelle,110,5,Ancien,Non,Non,Oui,Non,Non,Oui,Jamais,Jamais,Jamais,Parfois,65,85,Oui,Assez confiant,6,58.26,79.26
+2026-10-03 09:14:32,Nabeul,Maison individuelle,120,3,Nouveau,Oui,Oui,Oui,Oui,Oui,Oui,Quelques heures par jour,2 fois,Moins de 2 heures,Souvent,110,150,Non,Très confiant,10,102.1,142.1
+2026-10-03 15:38:49,Manouba,Maison traditionnelle,170,2,Ancien,Non,Oui,Non,Oui,Non,Oui,Plusieurs heures par jour,2 fois,Jamais,Souvent,45,55,Oui,Assez confiant,10,38.1,48.1
+2026-10-04 11:43:28,Manouba,Maison traditionnelle,140,2,Ancien,Non,Oui,Non,Oui,Non,Oui,Plusieurs heures par jour,2 fois,Jamais,Souvent,45,60,Oui,Assez confiant,10,38.1,52.1
+2026-10-04 14:03:00,Ariana,Maison traditionnelle,220,3,Nouveau,Oui,Oui,Oui,Oui,Non,Oui,Quelques heures par jour,1 fois,De 4 à 8 heures,Parfois,180,40,Oui,Très confiant,14,172.1,32.1
+2026-10-04 16:09:22,Sfax,Appartement,130,4,Nouveau,Oui,Oui,Oui,Oui,Non,Oui,Plusieurs heures par jour,3 fois ou plus,De 2 à 4 heures,Très confiant,200,220,Oui,Très confiant,10,190.1,210.1
+2026-10-05 09:31:00,Manouba,Maison individuelle,160,4,Nouveau,Non,Oui,Oui,Oui,Oui,Oui,Plusieurs heures par jour,3 fois ou plus,Jamais,Jamais,55,65,Oui,Très confiant,10,48.1,58.1
+2026-10-05 09:52:16,Kef,Appartement,90,3,Nouveau,Non,Oui,Oui,Oui,Non,Non,Plusieurs heures par jour,2 fois,Jamais,Toujours,35,45,Oui,Assez confiant,10,28.1,38.1
+2026-10-05 14:27:18,Monastir,Maison individuelle,300,5,Je ne sais pas,Non,Oui,Non,Oui,Non,Oui,Plusieurs heures par jour,3 fois ou plus,Jamais,Parfois,120,180,Je ne sais pas,Assez confiant,14,110.1,170.1
+2026-10-06 08:51:36,Ariana,Appartement,90,3,Nouveau,Non,Oui,Oui,Oui,Non,Non,Plusieurs heures par jour,2 fois,Jamais,Parfois,30,40,Oui,Très confiant,6,24.1,34.1
+2026-10-06 16:19:00,Sousse,Maison individuelle,150,6,Je ne sais pas,Non,Non,Oui,Oui,Non,Oui,Jamais,2 fois,De 4 à 8 heures,Parfois,55,70,Je ne sais pas,Très confiant,10,48.1,62.1
+2026-10-07 10:38:00,Ariana,Appartement,80,4,Nouveau,Non,Oui,Oui,Oui,Non,Non,Plusieurs heures par jour,2 fois,Jamais,Parfois,25,35,Oui,Très confiant,6,18.1,28.1
+2026-10-07 13:21:57,Ariana,Maison individuelle,110,2,Ancien,Non,Non,Non,Oui,Non,Oui,Jamais,2 fois,Jamais,Rarement,40,30,Oui,Très confiant,10,34.1,25.1
+2026-10-07 18:42:51,Manouba,Appartement,200,3,Nouveau,Oui,Oui,Oui,Oui,Non,Oui,Plusieurs heures par jour,2 fois,De 2 à 4 heures,Parfois,250,290,Oui,Très confiant,10,240.1,280.1
+2026-10-08 10:49:37,Manouba,Maison individuelle,170,3,Nouveau,Oui,Oui,Oui,Oui,Non,Oui,Toute la journée ou presque,3 fois ou plus,De 4 à 8 heures,Toujours,350,450,Oui,Très confiant,10,340.1,440.1
+2026-10-08 15:12:00,Monastir,Maison individuelle,100,4,Ancien,Non,Oui,Non,Oui,Non,Oui,Plusieurs heures par jour,2 fois,Jamais,Jamais,65,95,Non,Très confiant,10,58.1,88.1
+2026-10-08 16:25:51,Sousse,Maison individuelle,210,7,Je ne sais pas,Non,Non,Oui,Oui,Non,Oui,Jamais,2 fois,De 4 à 8 heures,Parfois,45,55,Je ne sais pas,Très confiant,10,38.1,48.1
+2026-10-09 11:52:00,Ariana,Maison individuelle,150,3,Nouveau,Non,Oui,Non,Oui,Non,Oui,Plusieurs heures par jour,1 fois,Jamais,Souvent,30,45,Oui,Très confiant,10,24.1,38.1
+2026-10-09 16:35:09,Ariana,Appartement,100,3,Nouveau,Non,Oui,Oui,Oui,Non,Non,Plusieurs heures par jour,2 fois,Jamais,Toujours,25,35,Oui,Assez confiant,10,18.1,28.1
+2026-10-09 20:16:34,Tunis,Maison individuelle,120,5,Nouveau,Non,Oui,Oui,Oui,Non,Oui,Plusieurs heures par jour,2 fois,De 2 à 4 heures,Parfois,30,40,Oui,Assez confiant,10,24.1,34.1
+2026-10-11 08:04:00,Jendouba,Maison individuelle,170,2,Ancien,Non,Non,Non,Oui,Non,Oui,Jamais,2 fois,Jamais,Souvent,35,40,Oui,Assez confiant,10,28.1,34.1
+2026-10-11 08:45:12,Sousse,Maison individuelle,180,3,Nouveau,Non,Oui,Oui,Oui,Non,Non,Plusieurs heures par jour,2 fois,Jamais,Souvent,70,90,Je ne sais pas,Peu confiant,10,62.1,82.1
+2026-10-11 12:31:42,Kairouan,Maison individuelle,80,4,Nouveau,Oui,Oui,Oui,Oui,Non,Oui,Toute la journée ou presque,2 fois,Moins de 2 heures,Rarement,150,220,Oui,Très confiant,6,142.1,212.1
+2026-10-12 10:22:47,Kef,Maison individuelle,200,3,Nouveau,Non,Oui,Oui,Oui,Non,Oui,Plusieurs heures par jour,2 fois,Jamais,Rarement,60,80,Oui,Très confiant,10,52.1,72.1
+2026-10-12 13:20:00,Nabeul,Maison individuelle,120,4,Nouveau,Oui,Oui,Oui,Oui,Oui,Oui,Quelques heures par jour,2 fois,Moins de 2 heures,Souvent,100,140,Non,Très confiant,10,92.1,132.1
+2026-10-12 18:23:41,Manouba,Appartement,230,2,Nouveau,Oui,Oui,Oui,Oui,Non,Oui,Plusieurs heures par jour,2 fois,De 2 à 4 heures,Parfois,280,320,Oui,Très confiant,10,270.1,310.1
+2026-10-13 08:57:14,Ariana,Appartement,120,2,Nouveau,Non,Oui,Oui,Oui,Non,Non,Plusieurs heures par jour,2 fois,Jamais,Toujours,25,35,Oui,Assez confiant,10,18.1,28.1
+2026-10-13 09:11:00,Ariana,Appartement,60,2,Nouveau,Non,Oui,Oui,Oui,Non,Non,Plusieurs heures par jour,2 fois,Jamais,Parfois,20,30,Oui,Très confiant,6,14.1,24.1
+2026-10-13 15:26:04,Tunis,Maison individuelle,100,5,Nouveau,Non,Oui,Oui,Oui,Non,Oui,Plusieurs heures par jour,2 fois,De 2 à 4 heures,Parfois,30,40,Oui,Assez confiant,10,24.1,34.1
+2026-10-14 12:59:38,Tunis,Maison individuelle,90,5,Nouveau,Non,Oui,Oui,Oui,Non,Oui,Plusieurs heures par jour,2 fois,De 2 à 4 heures,Parfois,25,35,Oui,Assez confiant,10,18.1,28.1
+2026-10-14 17:28:00,Tunis,Maison individuelle,110,4,Ancien,Oui,Oui,Oui,Oui,Oui,Oui,Toute la journée ou presque,2 fois,De 4 à 8 heures,Parfois,380,420,Oui,Assez confiant,10,370.1,410.1
+2026-10-14 19:08:13,Tunis,Appartement,90,4,Ancien,Oui,Oui,Oui,Oui,Non,Oui,Toute la journée ou presque,3 fois ou plus,De 4 à 8 heures,Souvent,250,300,Oui,Assez confiant,6,240.1,290.1
+2026-10-15 10:21:00,Ariana,Maison individuelle,120,4,Nouveau,Non,Oui,Non,Oui,Non,Oui,Plusieurs heures par jour,1 fois,Jamais,Souvent,30,40,Oui,Très confiant,10,24.1,34.1
+2026-10-15 15:03:26,Tozeur,Appartement,155,4,Nouveau,Non,Oui,Non,Oui,Non,Oui,Toute la journée ou presque,3 fois ou plus,De 2 à 4 heures,Parfois,120,280,Oui,Assez confiant,10,110.1,270.1
+2026-10-15 19:31:46,Nabeul,Maison individuelle,100,3,Nouveau,Oui,Oui,Oui,Oui,Oui,Oui,Quelques heures par jour,2 fois,Moins de 2 heures,Souvent,100,140,Non,Très confiant,10,92.1,132.1
+2026-10-16 09:17:06,Tunis,Maison individuelle,210,3,Nouveau,Non,Oui,Oui,Oui,Non,Oui,Plusieurs heures par jour,2 fois,Jamais,Rarement,70,90,Oui,Très confiant,10,62.1,82.1
+2026-10-16 14:29:00,Manouba,Maison individuelle,120,6,Nouveau,Non,Oui,Oui,Oui,Oui,Oui,Plusieurs heures par jour,3 fois ou plus,Jamais,Jamais,40,50,Oui,Très confiant,10,34.1,44.1
+2026-10-16 20:41:29,Tunis,Maison individuelle,130,5,Ancien,Oui,Oui,Oui,Oui,Oui,Oui,Toute la journée ou presque,2 fois,De 4 à 8 heures,Parfois,450,500,Oui,Assez confiant,10,440.1,490.1
+2026-10-17 12:29:00,Tozeur,Appartement,135,4,Nouveau,Non,Oui,Non,Oui,Non,Oui,Toute la journée ou presque,3 fois ou plus,De 2 à 4 heures,Parfois,100,250,Oui,Assez confiant,10,92.1,240.1
+2026-10-17 13:44:28,Ariana,Maison individuelle,100,2,Ancien,Non,Non,Non,Oui,Non,Oui,Jamais,2 fois,Jamais,Rarement,35,25,Oui,Très confiant,10,28.1,20.1
+2026-10-17 18:07:24,Ben Arous,Maison traditionnelle,180,6,Ancien,Non,Oui,Oui,Oui,Oui,Oui,Quelques heures par jour,3 fois ou plus,Jamais,Parfois,45,60,Oui,Assez confiant,10,38.1,52.1
+2026-10-18 08:12:55,Sfax,Appartement,130,4,Nouveau,Oui,Oui,Oui,Oui,Non,Oui,Plusieurs heures par jour,3 fois ou plus,De 2 à 4 heures,Toujours,180,200,Oui,Très confiant,10,170.1,190.1
+2026-10-18 14:39:52,Kairouan,Maison individuelle,220,2,Ancien,Oui,Oui,Oui,Oui,Oui,Oui,Toute la journée ou presque,2 fois,Plus de 8 heures,Rarement,350,400,Oui,Très confiant,10,340.1,390.1
+2026-10-19 07:42:31,Jendouba,Maison individuelle,180,6,Je ne sais pas,Non,Non,Oui,Oui,Non,Oui,Jamais,2 fois,De 4 à 8 heures,Parfois,55,70,Je ne sais pas,Très confiant,10,48.1,62.1
+2026-10-19 09:41:00,Nabeul,Maison individuelle,220,3,Ancien,Oui,Oui,Oui,Oui,Oui,Oui,Toute la journée ou presque,2 fois,Plus de 8 heures,Rarement,320,380,Oui,Très confiant,10,310.1,370.1
+2026-10-19 10:31:46,Tunis,Maison individuelle,90,5,Nouveau,Oui,Oui,Oui,Oui,Non,Oui,Toute la journée ou presque,2 fois,Moins de 2 heures,Rarement,180,220,Oui,Très confiant,6,172.1,212.1
+2026-10-20 12:08:39,Tozeur,Appartement,165,4,Nouveau,Non,Oui,Non,Oui,Non,Oui,Toute la journée ou presque,3 fois ou plus,De 2 à 4 heures,Parfois,110,260,Oui,Assez confiant,10,102.1,250.1
+2026-10-20 15:37:00,Kasserine,Maison individuelle,310,6,Je ne sais pas,Non,Oui,Non,Oui,Non,Oui,Plusieurs heures par jour,3 fois ou plus,Jamais,Parfois,90,130,Je ne sais pas,Assez confiant,14,82.1,122.1
+2026-10-20 17:19:05,Tunis,Maison individuelle,80,5,Nouveau,Non,Oui,Oui,Oui,Non,Oui,Quelques heures par jour,2 fois,Jamais,Parfois,25,35,Je ne sais pas,Assez confiant,6,18.1,28.1
+2026-10-21 10:50:00,Jendouba,Maison individuelle,150,2,Ancien,Non,Non,Non,Oui,Non,Oui,Jamais,2 fois,Jamais,Souvent,40,45,Oui,Assez confiant,10,34.1,38.1
+2026-10-21 11:52:34,Tunis,Maison individuelle,120,5,Nouveau,Non,Oui,Oui,Oui,Non,Oui,Plusieurs heures par jour,2 fois,De 2 à 4 heures,Parfois,30,40,Oui,Assez confiant,10,24.1,34.1
+2026-10-21 17:33:18,Ariana,Maison individuelle,120,4,Nouveau,Non,Oui,Non,Oui,Non,Oui,Plusieurs heures par jour,1 fois,Jamais,Souvent,30,40,Oui,Très confiant,10,24.1,34.1
+2026-10-22 10:54:38,Ariana,Maison individuelle,130,4,Nouveau,Non,Oui,Non,Oui,Non,Oui,Plusieurs heures par jour,1 fois,Jamais,Souvent,30,45,Oui,Très confiant,10,24.1,38.1
+2026-10-22 15:44:09,Ariana,Appartement,100,3,Nouveau,Non,Oui,Oui,Oui,Non,Non,Plusieurs heures par jour,2 fois,Jamais,Toujours,25,35,Oui,Assez confiant,10,18.1,28.1
+2026-10-22 16:36:00,Manouba,Maison individuelle,160,5,Nouveau,Non,Oui,Oui,Oui,Oui,Oui,Plusieurs heures par jour,3 fois ou plus,Jamais,Jamais,45,55,Oui,Très confiant,10,38.1,48.1
+2026-10-23 09:56:17,Tunis,Maison individuelle,120,3,Nouveau,Non,Oui,Non,Oui,Non,Oui,Quelques heures par jour,1 fois,Jamais,Parfois,40,55,Oui,Très confiant,10,34.1,48.1
+2026-10-23 11:02:00,Zaghouan,Maison individuelle,170,2,Ancien,Non,Oui,Oui,Oui,Non,Oui,Plusieurs heures par jour,1 fois,Jamais,Souvent,50,70,Oui,Assez confiant,10,44.1,62.1
+2026-10-23 17:46:22,Tunis,Maison individuelle,60,5,Nouveau,Non,Oui,Oui,Oui,Non,Oui,Quelques heures par jour,2 fois,Jamais,Parfois,20,30,Je ne sais pas,Assez confiant,6,14.1,24.1
+2026-10-24 09:28:46,Manouba,Maison traditionnelle,140,2,Ancien,Non,Oui,Non,Oui,Non,Oui,Plusieurs heures par jour,2 fois,Jamais,Souvent,45,60,Oui,Assez confiant,10,38.1,52.1
+2026-10-24 13:46:00,Ariana,Maison individuelle,140,5,Nouveau,Non,Oui,Non,Oui,Non,Oui,Plusieurs heures par jour,1 fois,Jamais,Souvent,30,45,Oui,Très confiant,10,24.1,38.1
+2026-10-24 16:28:17,Tozeur,Appartement,185,4,Nouveau,Non,Oui,Non,Oui,Non,Oui,Toute la journée ou presque,3 fois ou plus,De 2 à 4 heures,Parfois,120,290,Oui,Assez confiant,10,110.1,280.1
+2026-10-25 08:26:53,Jendouba,Maison individuelle,130,3,Ancien,Non,Non,Non,Oui,Non,Oui,Jamais,2 fois,Jamais,Souvent,35,40,Oui,Assez confiant,10,28.1,34.1
+2026-10-25 13:09:00,Ariana,Maison individuelle,130,5,Nouveau,Non,Oui,Non,Oui,Non,Oui,Plusieurs heures par jour,1 fois,Jamais,Souvent,30,45,Oui,Très confiant,10,24.1,38.1
+2026-10-25 20:14:39,Manouba,Maison individuelle,150,5,Nouveau,Non,Oui,Oui,Oui,Oui,Oui,Plusieurs heures par jour,3 fois ou plus,Jamais,Jamais,45,55,Oui,Très confiant,10,38.1,48.1
+2026-10-26 08:43:59,Tunis,Maison individuelle,130,5,Ancien,Oui,Oui,Oui,Oui,Oui,Oui,Toute la journée ou presque,2 fois,De 4 à 8 heures,Parfois,420,480,Oui,Assez confiant,10,410.1,470.1
+2026-10-26 14:57:31,Tunis,Maison traditionnelle,80,6,Ancien,Non,Non,Oui,Non,Non,Oui,Jamais,Jamais,Jamais,Parfois,50,65,Oui,Assez confiant,6,44.1,58.1
+2026-10-27 08:23:00,Beja,Maison individuelle,80,3,Nouveau,Non,Oui,Non,Oui,Non,Oui,Quelques heures par jour,2 fois,Jamais,Parfois,30,45,Oui,Très confiant,6,24.1,38.1
+2026-10-27 09:19:53,Ariana,Maison individuelle,230,3,Ancien,Non,Oui,Oui,Oui,Non,Oui,Plusieurs heures par jour,1 fois,Jamais,Souvent,60,80,Oui,Assez confiant,10,52.1,72.1
+2026-10-27 19:14:26,Jendouba,Maison individuelle,130,3,Ancien,Non,Non,Non,Oui,Non,Oui,Jamais,2 fois,Jamais,Souvent,35,40,Oui,Assez confiant,10,28.1,34.1
+2026-10-28 11:47:53,Tunis,Maison individuelle,120,5,Ancien,Oui,Oui,Oui,Oui,Oui,Oui,Toute la journée ou presque,2 fois,De 4 à 8 heures,Parfois,400,450,Oui,Assez confiant,10,390.1,440.1
+2026-10-28 14:54:00,Tunis,Maison individuelle,140,5,Ancien,Oui,Oui,Oui,Oui,Oui,Oui,Toute la journée ou presque,2 fois,De 4 à 8 heures,Parfois,420,470,Oui,Assez confiant,10,410.1,460.1
+2026-10-28 17:39:12,Ariana,Appartement,80,3,Je ne sais pas,Non,Oui,Oui,Non,Non,Oui,Plusieurs heures par jour,Jamais,De 2 à 4 heures,Parfois,20,30,Oui,Assez confiant,6,14.1,24.1
+2026-10-29 10:31:00,Monastir,Maison individuelle,130,5,Ancien,Non,Oui,Non,Oui,Non,Oui,Plusieurs heures par jour,2 fois,Jamais,Jamais,60,85,Non,Très confiant,10,52.1,78.1
+2026-10-29 12:36:48,Ariana,Maison individuelle,200,3,Ancien,Non,Oui,Oui,Oui,Non,Oui,Plusieurs heures par jour,1 fois,Jamais,Souvent,55,70,Oui,Assez confiant,10,48.1,62.1
+2026-10-29 14:42:17,Ben Arous,Maison traditionnelle,230,6,Ancien,Non,Oui,Oui,Oui,Oui,Oui,Quelques heures par jour,3 fois ou plus,Jamais,Parfois,50,65,Oui,Assez confiant,10,44.1,58.1
+2026-10-29 19:06:42,Manouba,Maison traditionnelle,160,2,Ancien,Non,Oui,Non,Oui,Non,Oui,Plusieurs heures par jour,2 fois,Jamais,Souvent,45,60,Oui,Assez confiant,10,38.1,52.1
+2026-10-30 11:18:45,Tunis,Maison individuelle,110,6,Nouveau,Non,Oui,Oui,Oui,Non,Oui,Quelques heures par jour,2 fois,Jamais,Parfois,30,40,Je ne sais pas,Assez confiant,6,24.1,34.1
+2026-10-30 17:44:00,Mahdia,Maison individuelle,200,3,Nouveau,Non,Oui,Oui,Oui,Non,Non,Plusieurs heures par jour,2 fois,Jamais,Souvent,55,70,Je ne sais pas,Peu confiant,10,48.1,62.1
+2026-10-30 18:26:14,Ariana,Maison traditionnelle,250,3,Nouveau,Oui,Oui,Oui,Oui,Non,Oui,Quelques heures par jour,1 fois,De 4 à 8 heures,Parfois,220,40,Oui,Très confiant,14,212.1,32.1
+2026-10-31 10:34:15,Tunis,Maison individuelle,50,3,Nouveau,Oui,Oui,Oui,Oui,Non,Oui,Toute la journée ou presque,2 fois,Moins de 2 heures,Rarement,160,200,Oui,Très confiant,6,152.1,192.1
+2026-10-31 12:43:00,Tunis,Maison individuelle,150,5,Ancien,Oui,Oui,Oui,Oui,Oui,Oui,Toute la journée ou presque,2 fois,De 4 à 8 heures,Parfois,480,520,Oui,Assez confiant,10,470.1,510.1
+2026-10-31 13:18:46,Tunis,Maison individuelle,100,5,Nouveau,Non,Oui,Oui,Oui,Non,Oui,Plusieurs heures par jour,2 fois,De 2 à 4 heures,Parfois,30,40,Oui,Assez confiant,10,24.1,34.1
+2026-11-01 09:23:15,Beja,Maison individuelle,70,3,Nouveau,Non,Oui,Non,Oui,Non,Oui,Quelques heures par jour,2 fois,Jamais,Parfois,35,50,Oui,Très confiant,6,28.1,44.1
+2026-11-01 15:06:00,Bizerte,Maison individuelle,110,4,Nouveau,Non,Oui,Oui,Oui,Non,Oui,Quelques heures par jour,2 fois,Jamais,Parfois,25,35,Je ne sais pas,Assez confiant,6,18.1,28.1
+2026-11-01 16:48:27,Ariana,Maison individuelle,370,4,Ancien,Non,Oui,Non,Oui,Oui,Oui,Toute la journée ou presque,3 fois ou plus,Jamais,Rarement,150,220,Oui,Assez confiant,14,140.1,210.1
+2026-11-01 18:36:49,Ariana,Maison individuelle,100,2,Ancien,Non,Non,Non,Oui,Non,Oui,Jamais,2 fois,Jamais,Rarement,35,25,Oui,Très confiant,10,28.1,20.1
+2026-11-02 09:01:00,Monastir,Maison individuelle,70,3,Ancien,Non,Oui,Non,Oui,Non,Oui,Plusieurs heures par jour,2 fois,Jamais,Jamais,55,80,Non,Très confiant,10,48.1,72.1
+2026-11-02 11:16:54,Monastir,Maison individuelle,100,4,Ancien,Non,Oui,Non,Oui,Non,Oui,Plusieurs heures par jour,2 fois,Jamais,Jamais,60,85,Non,Très confiant,10,52.1,78.1
+2026-11-02 19:24:36,Sousse,Maison individuelle,180,5,Nouveau,Non,Oui,Oui,Oui,Non,Non,Plusieurs heures par jour,2 fois,Jamais,Souvent,50,60,Je ne sais pas,Peu confiant,10,44.1,52.1
+2026-11-03 10:25:08,Kef,Appartement,120,5,Ancien,Non,Oui,Oui,Oui,Non,Non,Toute la journée ou presque,3 fois ou plus,De 4 à 8 heures,Toujours,45,60,Oui,Assez confiant,6,38.1,52.1
+2026-11-04 08:19:53,Beja,Maison traditionnelle,230,3,Nouveau,Oui,Oui,Oui,Oui,Non,Oui,Quelques heures par jour,1 fois,De 4 à 8 heures,Parfois,200,40,Oui,Très confiant,14,192.1,32.1
+2026-11-04 10:12:00,Ariana,Appartement,70,3,Nouveau,Non,Oui,Oui,Oui,Non,Non,Plusieurs heures par jour,2 fois,Jamais,Toujours,20,30,Oui,Assez confiant,10,14.1,24.1
+2026-11-04 13:27:49,Sousse,Maison individuelle,200,4,Nouveau,Non,Oui,Oui,Oui,Non,Non,Plusieurs heures par jour,2 fois,Jamais,Souvent,55,65,Je ne sais pas,Peu confiant,10,48.1,58.1
+2026-11-05 10:07:51,Nabeul,Maison individuelle,110,3,Nouveau,Oui,Oui,Oui,Oui,Oui,Oui,Quelques heures par jour,2 fois,Moins de 2 heures,Souvent,100,140,Non,Très confiant,10,92.1,132.1
+2026-11-05 13:17:00,Tunis,Appartement,120,7,Ancien,Non,Oui,Oui,Oui,Non,Non,Toute la journée ou presque,3 fois ou plus,De 4 à 8 heures,Toujours,45,60,Oui,Assez confiant,6,38.1,52.1
+2026-11-06 09:46:32,Jendouba,Maison individuelle,150,2,Ancien,Non,Non,Non,Oui,Non,Oui,Jamais,2 fois,Jamais,Souvent,40,45,Oui,Assez confiant,10,34.1,38.1
+2026-11-06 11:17:00,Monastir,Maison individuelle,130,4,Ancien,Non,Oui,Non,Oui,Non,Oui,Plusieurs heures par jour,2 fois,Jamais,Jamais,60,85,Non,Très confiant,10,52.1,78.1
+2026-11-06 13:56:38,Ariana,Maison individuelle,160,3,Nouveau,Non,Oui,Non,Oui,Non,Oui,Plusieurs heures par jour,1 fois,Jamais,Souvent,30,45,Oui,Très confiant,10,24.1,38.1
+2026-11-06 17:14:32,Tunis,Maison individuelle,100,4,Nouveau,Non,Oui,Non,Oui,Non,Oui,Quelques heures par jour,1 fois,Jamais,Parfois,40,55,Oui,Très confiant,10,34.1,48.1
+2026-11-07 08:34:29,Ariana,Maison individuelle,200,2,Ancien,Non,Oui,Oui,Oui,Non,Oui,Plusieurs heures par jour,1 fois,Jamais,Souvent,55,75,Oui,Assez confiant,10,48.1,68.1
+2026-11-07 14:53:28,Monastir,Maison individuelle,90,4,Ancien,Non,Oui,Non,Oui,Non,Oui,Plusieurs heures par jour,2 fois,Jamais,Jamais,55,75,Non,Très confiant,10,48.1,68.1
+2026-11-07 16:52:00,Kébili,Appartement,155,4,Nouveau,Non,Oui,Non,Oui,Non,Oui,Toute la journée ou presque,3 fois ou plus,De 2 à 4 heures,Parfois,100,250,Oui,Assez confiant,10,92.1,240.1
+2026-11-08 12:07:43,Tunis,Appartement,90,5,Ancien,Oui,Oui,Oui,Oui,Non,Oui,Toute la journée ou presque,3 fois ou plus,De 4 à 8 heures,Souvent,220,260,Oui,Assez confiant,6,210.1,250.1
+2026-11-08 13:25:00,Ariana,Appartement,120,2,Nouveau,Non,Oui,Oui,Oui,Non,Non,Plusieurs heures par jour,2 fois,Jamais,Toujours,25,35,Oui,Assez confiant,10,18.1,28.1
+2026-11-08 18:24:09,Tunis,Maison individuelle,120,3,Nouveau,Non,Oui,Non,Oui,Non,Oui,Quelques heures par jour,1 fois,Jamais,Parfois,40,55,Oui,Très confiant,10,34.1,48.1
+2026-11-09 08:39:17,Mednine,Maison individuelle,270,6,Je ne sais pas,Non,Oui,Non,Oui,Non,Oui,Plusieurs heures par jour,3 fois ou plus,Jamais,Parfois,80,110,Je ne sais pas,Assez confiant,14,72.1,102.1
+2026-11-09 14:25:00,Ariana,Appartement,100,4,Nouveau,Non,Oui,Oui,Oui,Non,Non,Plusieurs heures par jour,2 fois,Jamais,Parfois,25,35,Oui,Très confiant,6,18.1,28.1
+2026-11-09 16:42:17,Manouba,Maison individuelle,150,3,Nouveau,Oui,Oui,Oui,Oui,Non,Oui,Toute la journée ou presque,3 fois ou plus,De 4 à 8 heures,Toujours,320,360,Oui,Très confiant,10,310.1,350.1
+2026-11-10 08:34:00,Kébili,Maison traditionnelle,270,3,Nouveau,Oui,Oui,Oui,Oui,Non,Oui,Quelques heures par jour,1 fois,De 4 à 8 heures,Parfois,230,50,Oui,Très confiant,14,222.1,42.1
+2026-11-10 09:41:56,Ariana,Maison individuelle,80,2,Ancien,Non,Non,Non,Oui,Non,Oui,Jamais,2 fois,Jamais,Rarement,35,25,Oui,Très confiant,10,28.1,20.1
+2026-11-10 12:48:56,Tunis,Maison traditionnelle,90,5,Ancien,Non,Non,Oui,Non,Non,Oui,Jamais,Jamais,Jamais,Parfois,55,70,Oui,Assez confiant,6,48.1,62.1
+2026-11-10 15:48:52,Manouba,Maison individuelle,140,4,Nouveau,Oui,Oui,Oui,Oui,Non,Oui,Toute la journée ou presque,3 fois ou plus,De 4 à 8 heures,Toujours,310,350,Oui,Très confiant,10,300.1,340.1
+2026-11-11 20:05:36,Tunis,Appartement,90,6,Ancien,Non,Oui,Oui,Oui,Non,Non,Toute la journée ou presque,3 fois ou plus,De 4 à 8 heures,Toujours,40,55,Oui,Assez confiant,6,34.1,48.1
+2026-11-12 09:46:00,Monastir,Maison individuelle,120,5,Ancien,Non,Oui,Non,Oui,Non,Oui,Plusieurs heures par jour,2 fois,Jamais,Jamais,60,80,Non,Très confiant,10,52.1,72.1
+2026-11-12 16:13:22,Manouba,Appartement,200,4,Nouveau,Oui,Oui,Oui,Oui,Non,Oui,Plusieurs heures par jour,2 fois,De 2 à 4 heures,Parfois,240,280,Oui,Très confiant,10,230.1,270.1
+2026-11-12 20:11:43,Tunis,Maison individuelle,140,4,Nouveau,Non,Oui,Non,Oui,Non,Oui,Quelques heures par jour,1 fois,Jamais,Parfois,40,55,Oui,Très confiant,10,34.1,48.1
+2026-11-13 10:18:23,Ariana,Appartement,50,2,Je ne sais pas,Non,Oui,Oui,Non,Non,Oui,Plusieurs heures par jour,Jamais,De 2 à 4 heures,Parfois,20,30,Oui,Assez confiant,6,14.1,24.1
+2026-11-13 15:33:00,Siliana,Maison individuelle,220,5,Nouveau,Non,Oui,Oui,Oui,Non,Non,Plusieurs heures par jour,2 fois,Jamais,Souvent,60,75,Je ne sais pas,Peu confiant,10,52.1,68.1
+2026-11-13 19:03:21,Zaghouan,Maison individuelle,120,4,Ancien,Oui,Oui,Oui,Oui,Oui,Oui,Toute la journée ou presque,2 fois,De 4 à 8 heures,Parfois,350,400,Oui,Assez confiant,10,340.1,390.1
+2026-11-14 09:34:26,Manouba,Maison traditionnelle,160,3,Ancien,Non,Oui,Non,Oui,Non,Oui,Plusieurs heures par jour,2 fois,Jamais,Souvent,45,60,Oui,Assez confiant,10,38.1,52.1
+2026-11-14 10:58:00,Manouba,Maison individuelle,150,3,Nouveau,Oui,Oui,Oui,Oui,Non,Oui,Toute la journée ou presque,3 fois ou plus,De 4 à 8 heures,Toujours,280,320,Oui,Très confiant,10,270.1,310.1
+2026-11-14 11:27:45,Monastir,Maison individuelle,120,4,Ancien,Non,Oui,Non,Oui,Non,Oui,Plusieurs heures par jour,2 fois,Jamais,Jamais,65,90,Non,Très confiant,10,58.1,82.1
+2026-11-15 08:41:37,Tunis,Appartement,90,6,Ancien,Non,Oui,Oui,Oui,Non,Non,Toute la journée ou presque,3 fois ou plus,De 4 à 8 heures,Toujours,45,60,Oui,Assez confiant,6,38.1,52.1
+2026-11-15 17:11:00,Tunis,Maison individuelle,200,3,Nouveau,Non,Oui,Oui,Oui,Non,Oui,Plusieurs heures par jour,2 fois,Jamais,Rarement,60,80,Oui,Très confiant,10,52.1,72.1
+2026-11-15 17:54:11,Tunis,Maison traditionnelle,80,6,Ancien,Non,Non,Oui,Non,Non,Oui,Rarement,2 fois,Jamais,Parfois,50,65,Oui,Assez confiant,6,44.1,58.1
+2026-11-16 12:06:00,Manouba,Appartement,200,3,Nouveau,Oui,Oui,Oui,Oui,Non,Oui,Plusieurs heures par jour,2 fois,De 2 à 4 heures,Parfois,230,270,Oui,Très confiant,10,220.1,260.1
+2026-11-16 13:48:59,Tunis,Maison traditionnelle,60,6,Ancien,Non,Non,Oui,Non,Non,Oui,Jamais,Jamais,Jamais,Parfois,45,60,Oui,Assez confiant,6,38.1,52.1
+2026-11-16 19:52:08,Bizerte,Maison individuelle,120,3,Nouveau,Oui,Oui,Oui,Oui,Oui,Oui,Quelques heures par jour,2 fois,Moins de 2 heures,Souvent,100,140,Non,Très confiant,10,92.1,132.1
+2026-11-17 13:42:00,Ben Arous,Maison traditionnelle,210,6,Ancien,Non,Oui,Oui,Oui,Oui,Oui,Quelques heures par jour,3 fois ou plus,Jamais,Parfois,50,65,Oui,Assez confiant,10,44.1,58.1
+2026-11-17 14:32:58,Manouba,Maison traditionnelle,170,2,Ancien,Non,Oui,Non,Oui,Non,Oui,Plusieurs heures par jour,2 fois,Jamais,Souvent,45,60,Oui,Assez confiant,10,38.1,52.1
+2026-11-17 16:29:54,Siliana,Appartement,120,6,Ancien,Non,Oui,Oui,Oui,Non,Non,Toute la journée ou presque,3 fois ou plus,De 4 à 8 heures,Toujours,45,60,Oui,Assez confiant,6,38.1,52.1
+2026-11-18 08:36:14,Ariana,Appartement,70,3,Nouveau,Non,Oui,Oui,Oui,Non,Non,Plusieurs heures par jour,2 fois,Jamais,Toujours,25,35,Oui,Assez confiant,10,18.1,28.1
+2026-11-18 17:22:31,Manouba,Maison traditionnelle,160,2,Ancien,Non,Oui,Non,Oui,Non,Oui,Plusieurs heures par jour,2 fois,Jamais,Souvent,45,60,Oui,Assez confiant,10,38.1,52.1
+2026-11-19 11:52:16,Tunis,Maison individuelle,100,4,Nouveau,Non,Oui,Oui,Oui,Non,Oui,Plusieurs heures par jour,2 fois,De 2 à 4 heures,Parfois,30,40,Oui,Assez confiant,10,24.1,34.1
+2026-11-19 14:50:00,Manouba,Appartement,200,2,Nouveau,Oui,Oui,Oui,Oui,Non,Oui,Plusieurs heures par jour,2 fois,De 2 à 4 heures,Parfois,250,290,Oui,Très confiant,10,240.1,280.1
+2026-11-19 18:11:25,Manouba,Appartement,210,3,Nouveau,Oui,Oui,Oui,Oui,Non,Oui,Plusieurs heures par jour,2 fois,De 2 à 4 heures,Parfois,260,300,Oui,Très confiant,10,250.1,290.1
+2026-11-20 09:27:00,Ariana,Appartement,110,4,Nouveau,Non,Oui,Oui,Oui,Non,Non,Plusieurs heures par jour,2 fois,Jamais,Toujours,30,40,Oui,Assez confiant,10,24.1,34.1
+2026-11-20 10:56:08,Mednine,Appartement,185,5,Nouveau,Non,Oui,Non,Oui,Non,Oui,Toute la journée ou presque,3 fois ou plus,De 2 à 4 heures,Parfois,100,260,Oui,Assez confiant,10,92.1,250.1
+2026-11-20 14:09:33,Manouba,Maison individuelle,130,3,Nouveau,Oui,Oui,Oui,Oui,Non,Oui,Toute la journée ou presque,3 fois ou plus,De 4 à 8 heures,Toujours,280,320,Oui,Très confiant,10,270.1,310.1
+2026-11-21 10:36:19,Sidi Bouzid,Maison individuelle,200,6,Je ne sais pas,Non,Non,Oui,Oui,Non,Oui,Jamais,2 fois,De 4 à 8 heures,Parfois,55,70,Je ne sais pas,Très confiant,10,48.1,62.1
+2026-11-21 11:36:00,Tataouine,Appartement,135,5,Nouveau,Non,Oui,Non,Oui,Non,Oui,Toute la journée ou presque,3 fois ou plus,De 2 à 4 heures,Parfois,110,270,Oui,Assez confiant,10,102.1,260.1
+2026-11-21 15:08:00,Nabeul,Maison individuelle,90,3,Nouveau,Oui,Oui,Oui,Oui,Oui,Oui,Quelques heures par jour,2 fois,Moins de 2 heures,Souvent,100,140,Non,Très confiant,10,92.1,132.1
+2026-11-21 15:17:42,Tunis,Appartement,90,5,Ancien,Non,Oui,Oui,Oui,Non,Non,Toute la journée ou presque,3 fois ou plus,De 4 à 8 heures,Toujours,45,60,Oui,Assez confiant,6,38.1,52.1
+2026-11-21 18:47:21,Gabes,Maison individuelle,180,3,Ancien,Oui,Oui,Oui,Oui,Oui,Oui,Toute la journée ou presque,2 fois,Plus de 8 heures,Rarement,380,450,Oui,Très confiant,10,370.1,440.1
+2026-11-21 20:18:43,Beja,Maison individuelle,100,3,Nouveau,Non,Oui,Non,Oui,Non,Oui,Quelques heures par jour,2 fois,Jamais,Parfois,30,45,Oui,Très confiant,6,24.1,38.1
