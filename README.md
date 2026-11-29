@@ -358,6 +358,6 @@ Il offre une solution permettant d'estimer la consommation électrique selon les
 
 <p align="center">
 
-**Comprendre sa consommation pour mieux économiser l'énergie.**
+**Développé pour les citoyens tunisiens.**
 
 </p>
