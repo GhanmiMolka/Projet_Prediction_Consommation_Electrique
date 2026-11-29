@@ -220,8 +220,6 @@ Elle distingue :
 - Le coût de l'abonnement.
 - Le montant total estimé.
 
-Les estimations sont indicatives et peuvent différer des factures réelles en fonction des tarifs applicables et des autres frais éventuels.
-
 ---
 
 ## Technologies utilisées
