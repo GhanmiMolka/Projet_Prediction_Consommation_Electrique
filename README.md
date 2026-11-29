@@ -338,7 +338,7 @@ Projet académique réalisé dans le cadre de Mini projet 7 : Programmation avan
 
 ---
 
-## 🔮 Perspectives d'amélioration
+## Perspectives d'amélioration
 
 - Collecter davantage de données afin d'améliorer la généralisation des modèles.
 - Tester de nouveaux algorithmes de prédiction.
@@ -348,7 +348,7 @@ Projet académique réalisé dans le cadre de Mini projet 7 : Programmation avan
 
 ---
 
-## 📌 Conclusion
+## Conclusion
 
 Ce projet associe l'analyse de données, le Machine Learning et le développement web pour étudier et prédire la consommation électrique des foyers tunisiens.
 
