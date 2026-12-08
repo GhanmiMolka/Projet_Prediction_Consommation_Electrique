@@ -7,7 +7,7 @@ import os
 # CONFIGURATION DE LA PAGE
 st.set_page_config(
     page_title="ÉcoPrédict",
-    page_icon="⚡",
+    page_icon="",
     layout="wide",
     initial_sidebar_state="expanded"
 )
@@ -24,28 +24,28 @@ modele_hiver, modele_ete = charger_modeles()
 
 # NAVIGATION DANS LA BARRE LATÉRALE
 with st.sidebar:
-    st.title("⚡ ÉcoPrédict")
+    st.title("ÉcoPrédict")
     st.markdown("Votre assistant pour mieux consommer l'électricité.")
     st.divider()
     
     page = st.radio(
         "Navigation",
-        ["🏠 Estimation", "💡 Conseils & Économies", "ℹ️ À propos"]
+        ["Estimation", "Conseils & Économies", " À propos"]
     )
     
     st.divider()
     st.caption("© 2026 ÉcoPrédict. Un service pour les citoyens.")
 
 if modele_hiver is None or modele_ete is None:
-    st.error("❌ L'application n'est pas prête. Veuillez contacter l'administrateur.")
+    st.error("L'application n'est pas prête. Veuillez contacter l'administrateur.")
     st.stop()
 
 # PAGE 1 : ESTIMATION
-if page == "🏠 Estimation":
-    st.title("⚡ Estimez votre consommation et votre facture")
+if page == "Estimation":
+    st.title("Estimez votre consommation et votre facture")
     st.write("Renseignez les caractéristiques de votre logement pour découvrir votre consommation estimée et le montant de vos factures bimestrielles.")
 
-    tab1, tab2, tab3 = st.tabs(["🏠 Logement", "🔌 Équipements", "📅 Habitudes"])
+    tab1, tab2, tab3 = st.tabs(["Logement", "Équipements", "Habitudes"])
 
     with tab1:
         st.subheader("Informations générales")
@@ -192,37 +192,37 @@ if page == "🏠 Estimation":
 
         # Affichage
         st.divider()
-        st.header("📊 Vos résultats")
+        st.header("Vos résultats")
         
-        st.markdown("### ❄️ Hiver")
+        st.markdown("###  Hiver")
         col_h1, col_h2, col_h3 = st.columns(3)
         col_h1.metric("Consommation Mensuelle", f"{pred_hiver_mensuel:.1f} kWh")
         col_h2.metric("Consommation Bimestrielle (2 mois)", f"{conso_hiver_bimestre:.1f} kWh")
         col_h3.metric("Facture Estimée (2 mois)", f"{facture_hiver:.2f} DT")
 
-        st.markdown("### ☀️ Été")
+        st.markdown("###  Été")
         col_e1, col_e2, col_e3 = st.columns(3)
         col_e1.metric("Consommation Mensuelle", f"{pred_ete_mensuel:.1f} kWh")
         col_e2.metric("Consommation Bimestrielle (2 mois)", f"{conso_ete_bimestre:.1f} kWh")
         col_e3.metric("Facture Estimée (2 mois)", f"{facture_ete:.2f} DT")
 
         st.info(
-            f"💡 **Détail de la facture :** Pour un bimestre, vous payez un abonnement de "
+            f" **Détail de la facture :** Pour un bimestre, vous payez un abonnement de "
             f"**{abonnement_bimestre:.2f} DT** (soit 1.4 DT x {puissance_kva} kVA), auquel s'ajoute "
             f"le coût de votre consommation au tarif de {prix_kwh:.3f} DT/kWh."
         )
 
 # PAGE 2 : CONSEILS
-elif page == "💡 Conseils & Économies":
-    st.title("💡 Conseils pour faire des économies")
+elif page == " Conseils & Économies":
+    st.title(" Conseils pour faire des économies")
     st.write("Découvrez des astuces simples pour réduire votre consommation d'électricité et alléger vos factures.")
     
-    st.subheader("❄️ En hiver")
+    st.subheader(" En hiver")
     st.write("- **Baissez le chauffage** : 1°C de moins peut réduire votre facture de 7%.")
     st.write("- **Isolez vos fenêtres** : Utilisez des rideaux épais ou des joints pour empêcher l'air froid d'entrer.")
     st.write("- **Programmez votre chauffe-eau** : Ne le laissez pas allumé 24h/24.")
     
-    st.subheader("☀️ En été")
+    st.subheader(" En été")
     st.write("- **Réglez votre climatiseur à 26°C** : C'est la température idéale pour un bon confort sans surconsommer.")
     st.write("- **Fermez les volets** en journée pour garder la fraîcheur.")
     st.write("- **Entretenez votre climatiseur** : Un filtre propre fait consommer moins d'énergie.")
@@ -233,8 +233,8 @@ elif page == "💡 Conseils & Économies":
     st.write("- **Utilisez des programmes courts** pour la machine à laver et le lave-vaisselle.")
 
 # PAGE 3 : À PROPOS
-elif page == "ℹ️ À propos":
-    st.title("ℹ️ À propos de cette application")
+elif page == "À propos":
+    st.title(" À propos de cette application")
     
     st.markdown("""
     ### Notre mission
